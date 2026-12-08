@@ -43,6 +43,25 @@ Desarrollo aplicaciones web **de principio a fin**: del diseño de la base de da
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<br>
+<img src="assets/logos/nexaro.svg" width="52" align="left">
+&nbsp;&nbsp;<a href="https://github.com/AntonioMorera/Nexaro"><b>Nexaro</b></a><br>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/HERRAMIENTAS-f97316?style=flat-square" height="18">
+<br clear="left"><br>
+Un escritorio local con todos tus repositorios: de un vistazo ves qué tiene cambios sin commit, commits sin subir, PR, alertas de seguridad, CI fallando y visitas. Avisos en el móvil por Web Push, sin cuentas, sin base de datos y sin dependencias.
+<br><br>
+<img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E">
+<img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E">
+<img src="https://img.shields.io/badge/PWA-161b22?style=flat-square&logo=pwa&logoColor=f97316">
+<br><br>
+<a href="https://github.com/AntonioMorera/Nexaro"><b>Ver código →</b></a>
+<br><br>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 <img src="assets/divider.svg" width="100%">
