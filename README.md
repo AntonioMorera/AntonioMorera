@@ -78,27 +78,6 @@ Desarrollo aplicaciones web **de principio a fin**: del diseño de la base de da
 <tr>
 <td width="50%" valign="top">
 <br>
-<img src="assets/logos/de-aca-pa-alla.png" width="52" align="left">
-&nbsp;&nbsp;<a href="https://deacapalla.vercel.app/"><b>De acá pa allá</b></a><br>
-&nbsp;&nbsp;<img src="https://img.shields.io/badge/HERRAMIENTAS-f97316?style=flat-square" height="18">
-<br clear="left"><br>
-Suite PWA local-first para convertir y editar documentos PDF, imágenes, audio y vídeo en el navegador sin que los archivos salgan del dispositivo. Soporte offline.
-<br><br>
-<img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white">
-<img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6">
-<img src="https://img.shields.io/badge/Tailwind-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4">
-<img src="https://img.shields.io/badge/PWA-161b22?style=flat-square&logo=pwa&logoColor=f97316">
-<br><br>
-<a href="https://deacapalla.vercel.app/"><b>Ver herramienta →</b></a>
-<br><br>
-<a href="https://github.com/AntonioMorera/AntonioMorera/releases/latest/download/DeAcaPalla.apk"><img src="https://img.shields.io/badge/Descargar_para_Android-161b22?style=flat-square&logo=android&logoColor=3DDC84" alt="Descargar para Android"></a>
-<a href="https://github.com/AntonioMorera/AntonioMorera/releases/latest/download/DeAcaPalla.exe"><img src="https://img.shields.io/badge/Descargar_para_Windows-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZmlsbD0nIzAwNzhENCcgZD0nTTEgMWgxMHYxMEgxek0xMyAxaDEwdjEwSDEzek0xIDEzaDEwdjEwSDF6TTEzIDEzaDEwdjEwSDEzeicvPjwvc3ZnPg%3D%3D" alt="Descargar para Windows"></a>
-<br>
-<sub>Las apps también descargan música y vídeos de YouTube.</sub>
-<br><br>
-</td>
-<td width="50%" valign="top">
-<br>
 <img src="assets/logos/meloffy.png" width="52" align="left">
 &nbsp;&nbsp;<a href="https://meloffy.com/"><b>Meloffy</b></a><br>
 &nbsp;&nbsp;<img src="https://img.shields.io/badge/MULTIMEDIA-e4405f?style=flat-square" height="18">
@@ -111,8 +90,6 @@ Crea y escucha listas de reproducción colaborativas de YouTube en tiempo real c
 <a href="https://meloffy.com/"><b>Ver proyecto →</b></a>
 <br><br>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <br>
 <img src="assets/logos/examenestests.svg" width="52" align="left">
@@ -127,6 +104,8 @@ Evita perder horas redactando cuestionarios a mano: convierte apuntes en PDF y W
 <a href="https://examenestest.vercel.app/"><b>Ver demo →</b></a>
 <br><br>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <br>
 <img src="assets/logos/telamonet.png" width="52" align="left">
@@ -143,8 +122,6 @@ Centraliza la comunicación entre estudiantes y centros educativos: resuelve dud
 <a href="https://telamonet.vercel.app/home"><b>Ver proyecto →</b></a>
 <br><br>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <br>
 <a href="https://orionaiot.com/es/home/"><img src="assets/logos/orion-aiot.png" height="40" alt="Orion AIoT"></a><br>
@@ -158,6 +135,8 @@ Renueva la web corporativa de la empresa: catálogo de sensores urbanos en espa�
 <a href="https://orionaiot.com/es/home/"><b>Ver proyecto →</b></a>
 <br><br>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <br>
 <img src="assets/logos/portfolio.svg" width="52" align="left">
@@ -173,8 +152,6 @@ Reúne mis proyectos desplegados y trayectoria técnica, con fondo estelar en Ca
 <a href="https://antonio-morera-marrero.vercel.app/"><b>Visitar portfolio →</b></a>
 <br><br>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <br>
 <img src="assets/logos/nexaro.svg" width="52" align="left">
@@ -189,8 +166,6 @@ Un escritorio local con todos tus repositorios: de un vistazo ves qué tiene cam
 <br><br>
 <a href="https://github.com/AntonioMorera/Nexaro"><b>Ver código →</b></a>
 <br><br>
-</td>
-<td width="50%" valign="top">
 </td>
 </tr>
 </table>
